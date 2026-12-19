@@ -55,7 +55,7 @@ const SUPER_ADMINS = [
   'admin@payso.co',
   'admin@merchant.com',
   'burin@payso.co',
-  'nuttapong.k@tarad.com',
+  'nuttapong.k@payso.co',
   // เพิ่ม email super-admin ตรงนี้
 ];
 let adminRole = null; // null | 'superadmin' | 'viewer'
